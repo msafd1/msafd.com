@@ -6,7 +6,7 @@
 <title>mohammad safdari</title>
 <script>try{if(sessionStorage.getItem('introSeen')){document.documentElement.classList.add('seen')}else{sessionStorage.setItem('introSeen','1')}}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C2B24'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23D9A24A'/%3E%3Cpath d='M9 46 L24 21 L33 35 L42 19 L56 46' fill='none' stroke='%23F2EFE7' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
-<meta name="description" content="mohammad safdari is a systems engineer confident across the software and hardware stack.">
+<meta name="description" content="mohammad safdari is a systems engineer focused on hardware bring-up, testing, and validation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -95,6 +95,9 @@ footer { padding: 0 0 40px; font: 400 0.78rem/1 var(--mono); color: var(--muted)
 
 
 .hero .scroll { margin-left: auto; }
+.keep { text-transform: none; }
+.now dd a, .entry .org a { white-space: nowrap; }
+.now dd a, .entry .org a { color: inherit; text-decoration: underline; text-decoration-color: rgba(20, 48, 199, 0.45); text-underline-offset: 3px; }
 /* Intro: "ms" in statue blue, focusing out of a blur, then punching through to the site. */
 .intro { position: fixed; inset: 0; z-index: 100; background: #1430C7; animation: lift 0.3s ease-in 3s forwards; }
 .intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -174,7 +177,7 @@ main { position: relative; }
   .side { justify-self: stretch; max-width: 34em; margin-top: 0; padding: 18px; }
   .brand .word { display: none; }
 }
-@media (max-width: 560px) { .hero { min-height: 900px; } }
+@media (max-width: 560px) { .hero { min-height: 1080px; } }
 /* Statue theme: the head crowns the page, the foot stands at the bottom, both in the same blue duotone. */
 .hero { background: #1430C7; }
 .hero .art { position: absolute; inset: 0; background: url(img/head-px.png) 78% 30% / cover no-repeat; image-rendering: pixelated; }
@@ -219,11 +222,12 @@ html, body { overflow-x: clip; }
     <div class="stage">
       <h1>mohammad<br>safdari.</h1>
       <div class="side">
-        <p class="lede">systems engineer, confident across the software and hardware stack. in an ideal world i write the code, build the prototype and test it myself.</p>
+        <p class="lede">systems engineer focused on hardware bring-up, testing, and validation. i like building the rig, breaking it on the bench, finding the root cause, and making it survive production.</p>
         <dl class="now">
           <div><dt>working</dt><dd>systems engineer at pivotal engineering</dd></div>
-          <div><dt>building</dt><dd>an electromyography sleeve for robot hand data</dd></div>
-          <div><dt>studying</dt><dd>master of systems engineering</dd></div>
+          <div><dt>building</dt><dd>a forearm <span class="keep">sEMG</span> grip-force rig for robot manipulation (<a href="https://hi-dext.com">hi-dext.com</a>)</dd></div>
+          <div><dt>studying</dt><dd>master of systems engineering (test &amp; evaluation, part-time)</dd></div>
+          <div><dt>location</dt><dd>brisbane, au — open to us relocation (e-3 visa eligible)</dd></div>
         </dl>
         <div class="acts">
           <a class="act solid" href="#experience">see my work</a>
@@ -251,26 +255,22 @@ html, body { overflow-x: clip; }
         <p class="note">professional engineering experience</p>
         <article class="entry">
           <div class="head"><h3>systems engineer<span class="org">, pivotal engineering</span></h3><span class="when">september 2024 to now, brisbane</span></div>
-          <p>i design electrical and control systems for large industrial plants, then go to site and make them run. i took a pilot processing plant from prototype testing to live production, fixing logic, control loops, and electrical and network faults on running equipment.</p>
+          <p>i take industrial control systems from bench testing to live production, commissioning 200+ field sensors, actuators, and networked controllers on a pilot plant. most of my work is hil, fat, and sat validation: writing test procedures, tuning live pid loops under varying loads, sizing safety-critical panels, and isolating intermittent wiring, sensor, and ethernet faults on running hardware.</p>
         </article>
         <article class="entry">
-          <div class="head"><h3>machine learning researcher<span class="org">, biospine</span></h3><span class="when">october 2024 to march 2025, gold coast</span></div>
-          <p>i built the decoder for a brain–computer interface that helps people with paralysis move again, lifting real-world classification accuracy from 70% to 82%.</p>
+          <div class="head"><h3>machine learning engineer<span class="org">, biospine</span></h3><span class="when">october 2024 to march 2025, gold coast</span></div>
+          <p>built the pytorch decoder and python signal-processing pipeline for a brain–computer interface helping paralysed patients move again. focused heavily on cleaning noisy raw eeg data and diagnosing cross-session signal drift and overfitting, lifting real-world classification accuracy from 70% to 82%.</p>
         </article>
       </div>
       <div class="panel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" hidden>
         <p class="note">some projects i've built for fun</p>
         <article class="entry">
-          <div class="head"><h3>electromyography sleeve for robot data</h3></div>
-          <p>i'm building a wearable that reads forearm muscle signals to predict finger pose and fingertip force, so robots can learn dexterity from real hands. i designed the 8-channel circuit board, debugged it on the bench and wrote the tooling that logs synchronised ground truth from a meta quest 3 and force sensors.</p>
+          <div class="head"><h3>forearm <span class="keep">sEMG</span> grip-force interface <span class="org">(<a href="https://hi-dext.com">hi-dext.com</a>)</span></h3></div>
+          <p>building a battery-isolated esp32 + ti ads1299 rig that predicts continuous grip force from forearm muscle signals. after an external adc died on the bench, i routed a 20 kg load cell straight into a spare differential afe channel (gain 24) for hardware-synced 2 <span class="keep">kHz</span> capture with zero dropped frames. calibrated the squeeze rig within 2% error, built scripted multi-session python logging, and wired live 30–50 <span class="keep">Hz</span> force estimates into a mujoco so-101 fragile egg testbench (1–9 <span class="keep">N</span> windows) for lerobot policy evaluation.</p>
         </article>
         <article class="entry">
           <div class="head"><h3>autonomous race car</h3></div>
-          <p>i designed, wired and programmed a two-wheel-drive robot that drives itself around a track, from the laser-cut chassis to the c++ firmware that keeps it centred at the limit of grip. i took it from bench prototype to live track demos and kept cutting its lap times.</p>
-        </article>
-        <article class="entry">
-          <div class="head"><h3>ball and beam balancing controller</h3></div>
-          <p>i modelled a ball and beam system, then designed and tuned a controller on the bench until a servo held the rolling ball on target.</p>
+          <p>designed, wired, and programmed a laser-cut 2wd autonomous robot from scratch—solidworks chassis, onboard sensors, dual dc gear motors, and c++ state-machine + pid firmware. took it from bench bring-up to live track runs, logging serial telemetry to debug hardware edge cases, tune control gains, and cut lap times.</p>
         </article>
       </div>
     </div>
@@ -293,10 +293,10 @@ html, body { overflow-x: clip; }
   <section class="row" id="tools" aria-labelledby="tools-title">
     <div class="label"><h2 id="tools-title">tools</h2></div>
     <dl class="tools">
-      <div><dt>programming</dt><dd>python, c and c++, matlab, simulink, ladder logic, function blocks</dd></div>
-      <div><dt>mechatronics</dt><dd>solidworks, autocad, circuit board design and debugging, esp32, arduino</dd></div>
-      <div><dt>machine learning</dt><dd>pytorch and tensorflow</dd></div>
-      <div><dt>controls</dt><dd>control loop tuning, schneider m580, rockwell controllogix, ignition, aveva citect</dd></div>
+      <div><dt>validation &amp; test</dt><dd>hil, fat, and sat test planning, fault isolation on live hardware, closed-loop pid tuning, and functional safety (iec 61508/61511).</dd></div>
+      <div><dt>hardware &amp; bench bring-up</dt><dd>esp32, ti ads1299 analog front-ends, spi/i2c debugging, multimeter &amp; bench bring-up, solidworks cad, and panel power/thermal sizing.</dd></div>
+      <div><dt>software &amp; simulation</dt><dd>python for test scripting and signal processing, c/c++ embedded firmware, pytorch, mujoco, lerobot, and matlab/simulink.</dd></div>
+      <div><dt>industrial controls</dt><dd>schneider m580, rockwell controllogix, ignition scada, ethernet/ip, modbus tcp, and structured control logic (sfc/fbd/ladder).</dd></div>
     </dl>
   </section>
 
