@@ -198,6 +198,10 @@ main { position: relative; }
 .contact .copy { position: absolute; left: max(32px, calc((100vw - 1240px) / 2 + 32px)); bottom: 32px; font: 400 0.78rem/1 var(--mono); color: rgba(243, 227, 184, 0.75); }
 @media (max-width: 860px) { .contact .copy { left: 24px; } }
 html, body { overflow-x: clip; }
+@media (min-width: 861px) {
+  .hero { min-height: 0; height: max(560px, calc(25.9vw + 170px)); overflow: visible; }
+  .hero .side { position: relative; z-index: 3; }
+}
 .contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10, 27, 143, 0.75) 0%, rgba(10, 27, 143, 0.35) 50%, rgba(10, 27, 143, 0) 75%); }
 .contact > * { position: relative; }
 .contact h2 { color: #F3E3B8; } .contact h2 em { color: #F0D692; }
@@ -449,6 +453,19 @@ html, body { overflow-x: clip; }
     var fontsReady = document.fonts && document.fonts.load ? document.fonts.load(font(100)) : null;
     if (fontsReady) Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 500); })]).then(function () { t0 = performance.now(); start(); });
     else start();
+  })();
+
+  // the card can hang past the shorter banner on computers: push the page down just enough to clear it
+  (function () {
+    var hero = document.querySelector('.hero'), card = hero && hero.querySelector('.side');
+    if (!card) return;
+    function clear() {
+      hero.style.marginBottom = '';
+      var spill = card.getBoundingClientRect().bottom - hero.getBoundingClientRect().bottom;
+      if (spill > 0) hero.style.marginBottom = Math.ceil(spill + 24) + 'px';
+    }
+    clear(); window.addEventListener('resize', clear); window.addEventListener('load', clear);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(clear);
   })();
 
   // Sections focus in as they scroll into view.
