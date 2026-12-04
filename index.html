@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mohammad safdari</title>
 <script>try{if(sessionStorage.getItem('introSeen')){document.documentElement.classList.add('seen')}else{sessionStorage.setItem('introSeen','1')}}catch(e){}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C2B24'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23D9A24A'/%3E%3Cpath d='M9 46 L24 21 L33 35 L42 19 L56 46' fill='none' stroke='%23F2EFE7' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="description" content="mohammad safdari is a systems engineer focused on hardware bring-up, testing, and validation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -175,16 +174,15 @@ main { position: relative; }
   .nav a:not(.cta) { display: none; }
   .stage { grid-template-columns: 1fr; gap: 24px; }
   .side { justify-self: stretch; max-width: 34em; margin-top: 0; padding: 18px; }
-  .brand .word { display: none; }
+  .brand .word { display: inline; }
 }
 @media (max-width: 560px) { .hero { min-height: 1080px; } }
 /* Statue theme: the head crowns the page, the foot stands at the bottom, both in the same blue duotone. */
-.hero { background: #1430C7; }
-.hero .art { position: absolute; inset: 0; background: url(img/head-px.png) 78% 30% / cover no-repeat; image-rendering: pixelated; }
+.hero { background: #0A3DE6; }
+.hero .art { position: absolute; inset: 0; background: url(img/header.jpg) 100% 100% / cover no-repeat; }
 .hero .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10, 27, 143, 0.55) 0%, rgba(10, 27, 143, 0.2) 45%, rgba(10, 27, 143, 0) 70%), linear-gradient(0deg, rgba(10, 27, 143, 0.5), rgba(10, 27, 143, 0) 30%); }
 .hero h1 { color: #F3E3B8; }
 .hero .brand, .hero .mark { color: #F3E3B8; }
-.hero .mark circle { fill: #F0D692 !important; }
 .hero .nav { background: rgba(10, 27, 143, 0.35); border-color: rgba(243, 227, 184, 0.35); }
 .hero .nav a { color: rgba(243, 227, 184, 0.85); } .hero .nav a:hover { color: #F3E3B8; background: rgba(243, 227, 184, 0.1); }
 .hero .nav a.cta { background: #F3E3B8; color: #0F1F8A; } .hero .nav a.cta:hover { background: #FFF1CC; }
@@ -194,7 +192,7 @@ main { position: relative; }
 .hero .now dt::before { background: #1430C7; } .hero .now div:first-child dt::before { background: #2E5BFF; animation: none; }
 .hero .act.solid { background: #1430C7; border-color: #1430C7; color: #F3E3B8; } .hero .act.solid:hover { background: #0F25A0; }
 .hero .scroll { color: #F3E3B8; }
-.contact { background: #1430C7 url(img/temple-px.png) 75% 75% / cover no-repeat; image-rendering: pixelated; min-height: 560px; border-radius: 0; margin: 40px 0 0 calc(50% - 50vw); width: 100vw;
+.contact { background: #0A3DE6 url(img/footer.jpg) 40% 100% / cover no-repeat; min-height: 560px; border-radius: 0; margin: 40px 0 0 calc(50% - 50vw); width: 100vw;
   padding: 110px max(32px, calc((100vw - 1240px) / 2 + 32px)) 120px; }
 .contact { margin-bottom: 0; } main.wrap { padding-bottom: 0; margin-bottom: 0; }
 .contact .copy { position: absolute; left: max(32px, calc((100vw - 1240px) / 2 + 32px)); bottom: 32px; font: 400 0.78rem/1 var(--mono); color: rgba(243, 227, 184, 0.75); }
@@ -203,7 +201,7 @@ html, body { overflow-x: clip; }
 .contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10, 27, 143, 0.75) 0%, rgba(10, 27, 143, 0.35) 50%, rgba(10, 27, 143, 0) 75%); }
 .contact > * { position: relative; }
 .contact h2 { color: #F3E3B8; } .contact h2 em { color: #F0D692; }
-@media (max-width: 860px) { .contact { padding: 72px 24px 110px; min-height: 520px; } .hero .stage { align-content: space-between; padding-bottom: 84px; } .hero .art { background-size: auto 58%; background-position: 70% 44%; -webkit-mask-image: linear-gradient(180deg, transparent 17%, #000 27%, #000 70%, transparent 80%); mask-image: linear-gradient(180deg, transparent 17%, #000 27%, #000 70%, transparent 80%); } .hero { background: #1532C6; } .hero .art::after { background: linear-gradient(180deg, rgba(10, 27, 143, 0.6) 0%, rgba(10, 27, 143, 0.15) 40%, rgba(10, 27, 143, 0.6) 100%); } .contact { background-position: 88% 80%; } }
+@media (max-width: 860px) { .contact { padding: 72px 24px 110px; min-height: 520px; } .hero .stage { align-content: space-between; padding-bottom: 84px; } .hero .art { background-size: auto 62%; background-position: 86% 0%; -webkit-mask-image: linear-gradient(180deg, #000 52%, transparent 62%); mask-image: linear-gradient(180deg, #000 52%, transparent 62%); } .hero { background: #0A3DE6; } .hero .art::after { background: linear-gradient(180deg, rgba(10, 27, 143, 0.6) 0%, rgba(10, 27, 143, 0.15) 40%, rgba(10, 27, 143, 0.6) 100%); } .contact { background-position: 88% 80%; } }
 
 </style>
 </head>
@@ -216,7 +214,7 @@ html, body { overflow-x: clip; }
   <div class="art" aria-hidden="true"></div>
   <div class="wrap">
     <div class="bar">
-      <a class="brand" href="#" aria-label="mohammad safdari, back to top"><svg class="mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M2 28 L14 8 L22 20 L30 6 L46 28" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="9" r="3.2" style="fill: var(--sun)"/></svg><span class="word">mohammad safdari</span></a>
+      <a class="brand" href="#" aria-label="mohammad safdari, back to top"><span class="word">mohammad safdari</span></a>
       <nav class="nav" aria-label="sections"><a href="#experience">experience</a><a href="#education">education</a><a href="#tools">tools</a><a class="cta" href="#contact">contact</a></nav>
     </div>
     <div class="stage">
@@ -309,7 +307,7 @@ html, body { overflow-x: clip; }
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">if you've made it this far <em>- get in touch</em></h2>
+    <h2 id="contact-title">get in touch</h2>
     <div class="links">
       <a data-goatcounter-click="email-click" href="mailto:safdari371@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>safdari371@gmail.com</a>
       <a href="https://www.linkedin.com/in/msafd/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg>linkedin</a>
